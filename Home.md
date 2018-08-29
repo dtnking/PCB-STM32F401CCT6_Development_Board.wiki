@@ -1,5 +1,5 @@
 Welcome to the PCB-STM32F401CCT6_Development_Board wiki!<br />
-This is a project to design STM32F401CCT6 development board using KiCad.
+This is a project to design STM32F401CCT6 development board using KiCad.<br />
 Things to remember:<br />
 1. To generate oval drill hole, use zero trailing setting (drill file is generated using the new decimal point format, but some program does not understand that new format like PCB panelizer tool. Perhaps it understands, but there is bug in the program. So, by choosing the zero trailing suppression, it will be using the old format).<br />
 
